@@ -1,0 +1,95 @@
+/* src/index.css - global styles */
+:root {
+  --page-bg: #f6f7fb;
+  --card-bg: #ffffff;
+  --card-border: #e6e6e9;
+  --text-color: #1f2933;
+  --muted: #6b7280;
+  --container-max: 1200px;
+}
+
+/* Reset-ish */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--text-color);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.4;
+}
+
+/* Main page container center + width */
+.app-container {
+  max-width: var(--container-max);
+  margin: 24px auto;
+  padding: 16px;
+}
+
+.app-title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text-color);
+  text-align: center;   
+}
+
+/* Grid */
+.countries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px 22px;
+  align-items: start;
+  justify-items: center;
+}
+
+/* Card */
+.country-card {
+  width: 180px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 14px 12px;
+  text-align: center;
+  box-shadow: 0 1px 2px rgba(16,24,40,0.03);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.country-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(16,24,40,0.08);
+}
+
+/* Flag */
+.flag-img {
+  width: 110px;
+  height: 72px;
+  object-fit: contain;
+  display: block;
+  margin: 6px auto 12px auto;
+}
+
+/* Country name style */
+.country-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text-color);
+  margin-top: 4px;
+}
+
+/* Loading and error */
+.centered {
+  text-align: center;
+  margin-top: 80px;
+  color: var(--muted);
+  font-size: 18px;
+}
